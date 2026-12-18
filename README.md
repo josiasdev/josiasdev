@@ -2,74 +2,80 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Sora&weight=700&size=32&duration=2500&pause=800&color=FFFFFF&center=true&vCenter=true&width=600&lines=%F0%9F%91%8B+Francisco+Josias+da+Silva+Batista" alt="Typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Sora&weight=700&size=32&duration=2500&pause=800&color=FFFFFF&center=true&vCenter=true&width=700&lines=%F0%9F%91%8B+Francisco+Josias+da+Silva+Batista" alt="Typing" />
 
 </div>
 
-<p align="center"><code>Desenvolvedor Web3 & Blockchain | Graduando em Engenharia de Software</code></p>
+<p align="center"><code>Engenharia de Software (UFC) | Backend, Web3 e IA aplicada</code></p>
 
 ---
 
 ## Quem sou eu
 
-Sou **Francisco Josias da Silva Batista**, tenho 23 anos e moro em Quixadá, CE.  
-Atualmente curso **Engenharia de Software** na **Universidade Federal do Ceará (UFC)**, atuo como **Desenvolvedor Residente em Web 3.0** no iRede e sou **Embaixador da rede Stellar no Brasil**.
+Sou **Francisco Josias da Silva Batista**, de Quixadá-CE, Brasil.  
+Curso **Engenharia de Software** na **Universidade Federal do Ceará (UFC - Campus Quixadá)** e atuo como **Desenvolvedor Residente em Web 3.0** no **Instituto iRede**.
 
-Tenho grande interesse em **Web3, Smart Contracts (Solidity/Rust) e arquitetura de software**, buscando aplicar meus conhecimentos no desenvolvimento de soluções descentralizadas (dApps) e integração com microserviços.  
-Meu objetivo é evoluir continuamente como engenheiro de software e contribuir para a construção de projetos de alto impacto no ecossistema blockchain.
-
----
-
-## Credenciais & Comunidades
-
-<div align="center">
-  <a href="https://certify.one/c/npkRmN?t=53N4hrdJ5K" target="_blank">
-    <img src="./badge-onb.png" width="140" alt="Integrante da Comunidade de Especialistas em Blockchain - Observatório Nacional de Blockchain" />
-  </a>
-  <br>
-  <strong>Integrante da Comunidade de Especialistas em Blockchain</strong><br>
-  <sub>Observatório Nacional de Blockchain Emitido em Nov/2026</sub>
-</div>
+Tenho interesse em **backend, arquitetura de software, Web3 (Solidity/Rust) e IA aplicada com Python**, construindo soluções que conectam APIs, dados e produtos reais.  
+Gosto de aprender na prática, escrever código limpo e evoluir em projetos com impacto técnico.
 
 ---
 
-## Conecte-se Comigo
+## Destaques
+
+- Residência em Web 3.0 no Instituto iRede (Top 8 nacional entre 70 vagas)
+- Experiência com APIs REST, SQL, Docker, Git e testes/depuração
+- Projetos com Python/FastAPI, Java/Spring Boot, Node.js, Solidity e Rust/Soroban
+- 1º lugar no Corredores Digitais Bora Criar 2026 (CoinConut / ImpactLedger ESG)
+- Nota 9,5 no Hackathon Web3 RESTIC 29 (CoinConut / ImpactLedger ESG)
+
+---
+
+## Projetos em destaque
+
+- **[Tutor Crypto AI](https://github.com/josiasdev/tutor-crypto-ai)** - Agente educacional com RAG em Python (FastAPI, LangChain, ChromaDB, Ollama)
+- **[CoinConut / ImpactLedger ESG](https://github.com/josiasdev/coinconut-hackathon)** - Rastreabilidade Web3 para logística reversa (Solidity, Hardhat, ERC-1155)
+- **[OrderMS](https://github.com/josiasdev/orderms)** - Microsserviço assíncrono em Java 21 (Spring Boot, RabbitMQ, MongoDB)
+- **[CandidatosAPI](https://github.com/josiasdev/CandidatosAPI)** - API REST analítica em Python (FastAPI, MongoDB, Swagger)
+
+---
+
+## Conecte-se comigo
 
 <div align="center">
 
-### Confira meu Portfólio Pessoal
+### Confira meu portfólio
 
-**Projetos, hackathons e contato reunidos em um só lugar**
+**Projetos, experiências e contato em um só lugar**
 
 <a href="https://josias-batista-portfolio.vercel.app/" target="_blank">
-  <img src="https://img.shields.io/badge/Acessar_Portfólio-4ade80?style=for-the-badge&color=00bfbf&logoColor=white&height=80" />
+  <img src="https://img.shields.io/badge/Acessar_Portfólio-4ade80?style=for-the-badge&color=00bfbf&logoColor=white" />
 </a>
 
 </div>
 
 <div align="center">
 
-### Redes Profissionais e Contato
+### Redes profissionais e contato
 
-**Buscando novas oportunidades e conexões no ecossistema Web3 e de tecnologia.**
-  
 <p>
   <a href="https://www.linkedin.com/in/josias-batista/"><img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn" /></a>
-  <a href="mailto:josiasmartins098@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Gmail" /></a>
+  <a href="mailto:josiasbatistadev@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Gmail" /></a>
+  <a href="https://github.com/josiasdev"><img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub" /></a>
 </p>
 
 </div>
 
 ---
 
-## Linguagens e Tecnologia
+## Linguagens e tecnologias
+
 <div style="display: inline_block" align="center"><br>
-   <img align="center" src="https://skillicons.dev/icons?i=solidity,rust,ts,nodejs,nestjs,java,postgres,docker,aws,react&theme=dark" />
+  <img align="center" src="https://skillicons.dev/icons?i=python,java,ts,js,solidity,rust,nodejs,nestjs,fastapi,spring,react,nextjs,postgres,mongodb,docker,git,aws&theme=dark" />
 </div>
 
 ---
 
-## Estatísticas do Github
+## Estatísticas do GitHub
 
 <div align="center">
 
@@ -81,32 +87,5 @@ Meu objetivo é evoluir continuamente como engenheiro de software e contribuir p
 <div align="center">
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=josiasdev&theme=dark&background=0D1117&ring=00bfbf&fire=00bfbf&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00bfbf&sideLabels=FFFFFF&dates=FFFFFF&hide_border=true)](https://github.com/josiasdev)
-
-</div>
-
----
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Georgia&style=italic&size=18&duration=3500&pause=1200&color=63B3ED&center=true&vCenter=true&width=580&lines=%22+Construindo+o+futuro+descentralizado.+%22;%22+Bloco+por+bloco.+%22">
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&style=italic&size=18&duration=3500&pause=1200&color=1a56a0&center=true&vCenter=true&width=580&lines=%22+Construindo+o+futuro+descentralizado.+%22;%22+Bloco+por+bloco.+%22" alt="Quote" />
-</picture>
-
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/josiasdev/josiasdev/output/github-snake-dark.svg" />
-  <img alt="Snake animation" src="https://raw.githubusercontent.com/josiasdev/josiasdev/output/github-snake.svg" />
-</picture>
-
-</div>
-
-
-<br>
-<sub> Francisco Josias da Silva Batista </sub>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=00bfbf&height=120&section=footer"/>
 
 </div>
